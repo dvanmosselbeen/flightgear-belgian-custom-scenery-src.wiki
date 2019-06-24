@@ -1,1 +1,1 @@
-FlightGear Flight Simulator - Custom Belgian scenery
+FlightGear Flight Simulator - Custom Belgian scenery by David Van Mosselbeen
